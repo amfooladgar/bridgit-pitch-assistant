@@ -1,0 +1,28 @@
+[project]
+name = "bridgit-pitch-assistant"
+version = "0.1.0"
+description = "Dual-index RAG service that drafts real-time networking pitches for Bridgit Social"
+readme = "README.md"
+requires-python = ">=3.10"
+
+# <-- dependencies go here
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic",
+  "pydantic-settings",
+  "python-dotenv",
+  "openai",
+  "chromadb",
+  "pinecone",
+  "typer",
+]
+
+[tool.uv]
+package = true
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100
