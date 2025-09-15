@@ -1,0 +1,9 @@
+id,type,sector,source_file,text
+p1,public,HealthTech,bridgit_examples.csv,We build AI solutions for predictive healthcare, helping hospitals reduce costs and improve patient outcomes.
+p2,public,Sustainability,bridgit_examples.csv,Our platform connects restaurants with local shelters to reduce food waste and feed communities in need.
+p3,public,FinTech,bridgit_examples.csv,We empower small businesses with real-time cashflow forecasting tools to secure better financing.
+p4,public,Networking,bridgit_examples.csv,We provide real-time tools to help professionals connect with the right people at live events.
+r1,public,Cloud/AI,bridgit_examples.csv,Cloud Architect with 9+ years experience in Kubernetes, automation, and AI-driven infrastructure scaling.
+r2,public,Data Science,bridgit_examples.csv,Data Scientist skilled in predictive modeling and machine learning, with experience in healthcare analytics.
+r3,public,Product Management,bridgit_examples.csv,Product Manager with expertise in launching SaaS platforms, aligning cross-functional teams, and scaling go-to-market strategy.
+r4,public,Sustainability,bridgit_examples.csv,Engineer passionate about sustainable energy solutions and optimizing supply chains for greener impact.
